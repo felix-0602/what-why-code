@@ -1,0 +1,11 @@
+# 个人能力档案 —— 测评出的私人数据,不入库
+wwc/profile.md
+
+# ZCode 会话生成的临时文件(计划、缓存等)
+.zcode/
+
+# 编辑器/系统杂物
+.DS_Store
+*.swp
+.vscode/
+.idea/
